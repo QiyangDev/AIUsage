@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+
+# Xcode build products
+.DerivedData/
+build/
+Build/
+DerivedData/
+
+# Xcode user data
+*.xcuserstate
+xcuserdata/
+*.xcscmblueprint
+
+# SwiftPM
+.build/
+.swiftpm/
+
+# Test and profiling outputs
+*.xccovarchive
+*.xcresult
+profile-data/
+
+# App distribution artifacts
+*.ipa
+*.dSYM.zip
+*.dSYM
